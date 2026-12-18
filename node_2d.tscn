@@ -17,7 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://btoq320pyk7th" path="res://champignon_mechant_saut_128.png" id="Texture_champignon_violet"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kdubu"]
-size = Vector2(6157, 124)
+size = Vector2(38526, 124)
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2w6qb"]
 
@@ -279,7 +279,7 @@ autoplay = true
 script = ExtResource("5_q6r6c")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=312044590]
-position = Vector2(1521.5, 309)
+position = Vector2(9096, 428)
 shape = SubResource("RectangleShape2D_kdubu")
 
 [node name="départ" type="StaticBody2D" parent="." unique_id=1994060532]
@@ -580,4 +580,4 @@ position = Vector2(-3.999999, -20.000002)
 scale = Vector2(0.34800506, 0.4395826)
 sprite_frames = SubResource("SpriteFrames_ebxd8")
 autoplay = "default"
-frame_progress = 0.29746792
+frame_progress = 0.76446205
