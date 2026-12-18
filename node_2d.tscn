@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dxw1knfx6n5oc" path="res://fond_monde1_01_ciel.png" id="1_0h7mo"]
 [ext_resource type="Script" uid="uid://ynsq1vpy14ih" path="res://déplacement.gd" id="1_epypp"]
 [ext_resource type="Texture2D" uid="uid://bg3s8185n8w6n" path="res://fond_monde1_03_collines.png" id="2_nr8wp"]
+[ext_resource type="Texture2D" uid="uid://twm8otmgct7b" path="res://fond_monde1_04_lumiere.png" id="3_d2bti"]
 [ext_resource type="Texture2D" uid="uid://vl3ttd56jccq" path="res://platform_floating_384x128.png" id="3_q6r6c"]
 [ext_resource type="Script" uid="uid://bbhwgleofxf12" path="res://mort.gd" id="5_q6r6c"]
 [ext_resource type="Texture2D" uid="uid://cc4ftudna6kto" path="res://Slime royal pixelisé, couronne et cape.png" id="6_x0ka3"]
@@ -250,6 +251,7 @@ offset_top = 3.0
 offset_right = 1920.0
 offset_bottom = 1083.0
 texture = ExtResource("1_0h7mo")
+metadata/_edit_use_anchors_ = true
 
 [node name="Image" type="TextureRect" parent="Fond" unique_id=1117100562]
 anchors_preset = 15
@@ -261,6 +263,12 @@ mouse_filter = 2
 texture = ExtResource("2_nr8wp")
 expand_mode = 1
 stretch_mode = 6
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="Fond" unique_id=718056201]
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("3_d2bti")
 
 [node name="MusiqueFond" type="AudioStreamPlayer" parent="." unique_id=438537021]
 stream = ExtResource("11_musiquefond")
@@ -568,7 +576,7 @@ color_ramp = SubResource("Gradient_explosion")
 position = Vector2(1, 2)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MOI" unique_id=1655396387]
-position = Vector2(-1.9999998, 12.999999)
+position = Vector2(1.1920929e-07, 12.999999)
 scale = Vector2(0.38976017, 0.45338395)
 sprite_frames = SubResource("SpriteFrames_ebxd8")
 autoplay = "default"
