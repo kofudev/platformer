@@ -22,3 +22,5 @@ Un petit jeu de plateforme 2D fait avec Godot 4.8 et GDScript, pour apprendre le
 ## Images
 
 Les sprites et les décors sont générés avec une IA, puis découpés et animés dans Godot.
+
+Projet en cours : le dépôt se met à jour tout seul quand le projet change.
