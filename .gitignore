@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Fichiers non publics
+musique_fond.mp3
+45908.jpg
+45908.jpg.import
+*.tmp
+.vscode/
